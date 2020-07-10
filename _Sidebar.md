@@ -5,3 +5,5 @@
 [Quick guide](https://github.com/blueberry-jam/secprac-web/wiki/Quick-guide)
 
 [Extensive documentation](https://github.com/blueberry-jam/secprac-web/wiki/Extensive-documentation)
+
+[Preview video](https://github.com/blueberry-jam/secprac-web/wiki/Preview-video)
