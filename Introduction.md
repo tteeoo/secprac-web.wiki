@@ -2,6 +2,8 @@
 
 `secprac` is a platform to create cyber security practice games for Linux systems similar to the Cyber Patriot competition.
 
+It provides real time vulnerability checking with notifications and a live leaderboard.
+
 `secprac` is free and open source software under the MIT License, originally developed by Theo Henson and Greer Page.
 
 # Why
