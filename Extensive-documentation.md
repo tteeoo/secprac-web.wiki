@@ -24,6 +24,8 @@ If you are using a different distribution, you should see which package manager 
 
 # Setting up secprac
 
+### Downloading the secprac server
+
 Now you will need to download secprac.
 
 To do this we will you one of the programs that we installed earlier: `git`.
@@ -34,4 +36,12 @@ Run the following command:
 git clone https://github.com/blueberry-jam/secprac-web
 ```
 
-If you look with a file manager or with `ls` you should see a new directory `secprac-web`.
+If you look with `ls` you should see a new directory `secprac-web`.
+
+Move into that directory with:
+
+```
+cd secprac-web
+```
+
+### Getting vulnerability scripts
