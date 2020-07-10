@@ -1,6 +1,4 @@
-# [![secprac](https://raw.githubusercontent.com/blueberry-jam/secprac-web/master/web/static/img/secprac-name.svg)](https://github.com/blueberry-jam/secprac-web/wiki/Home)
-
-[Introduction](https://github.com/blueberry-jam/secprac-web/wiki/Introduction)
+# [![secprac](https://raw.githubusercontent.com/blueberry-jam/secprac-web/master/web/static/img/secprac-name.svg)](https://github.com/blueberry-jam/secprac-web/wiki)
 
 [Quick guide](https://github.com/blueberry-jam/secprac-web/wiki/Quick-guide)
 
