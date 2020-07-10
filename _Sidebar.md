@@ -7,3 +7,5 @@
 [Extensive documentation](https://github.com/blueberry-jam/secprac-web/wiki/Extensive-documentation)
 
 [Preview video](https://github.com/blueberry-jam/secprac-web/wiki/Preview-video)
+
+[Contributing](https://github.com/blueberry-jam/secprac-web/wiki/Contributing)
