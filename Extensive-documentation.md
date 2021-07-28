@@ -33,7 +33,7 @@ To do this we will you one of the programs that we installed earlier: `git`.
 Run the following command:
 
 ```
-git clone https://github.com/blueberry-jam/secprac-web
+git clone https://github.com/tteeoo/secprac-web
 ```
 
 If you look with `ls` you should see a new directory `secprac-web`.
